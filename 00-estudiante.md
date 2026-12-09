@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** Sanabria Bianca Yoana
+- **Tecnicatura:** Higiene y Seguridad
+- **Cohorte / turno:** Mañana
+- **Fecha:** 09 de diciembre del 2026
